@@ -1,0 +1,13 @@
+{
+  "name": "spacelab-patterns",
+  "version": "1.0.0",
+  "description": "Design patterns implementation",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
